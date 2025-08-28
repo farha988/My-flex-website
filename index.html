@@ -1,0 +1,318 @@
+
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>ProSite — Professional PK Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+    <!-- header -->
+    <header class="site-header" role="banner">
+      <div class="brand" aria-hidden="false">
+        <div class="logo">PS</div>
+        <div style="display:flex;flex-direction:column">
+          <div class="title">ProSite</div>
+          <div style="font-size:12px;opacity:0.9">Professional Solutions</div>
+        </div>
+      </div>
+
+      <!-- desktop nav -->
+      <nav class="primary" role="navigation" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#products">Products</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#team">Team</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact" class="cta" style="background:rgba(255,255,255,0.12);padding:8px 12px;border-radius:8px">Contact</a>
+      </nav>
+
+      <!-- mobile toggle -->
+      <input class="menu-toggle" id="menuToggle" type="checkbox" />
+      <label for="menuToggle" class="hamburger" aria-hidden="false">
+        <span></span>
+      </label>
+   
+
+    <!-- mobile nav panel -->
+    <div class="mobile-nav" aria-hidden="true">
+      <div class="mobile-panel" role="dialog" aria-modal="true">
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#products">Products</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#team">Team</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+        <label for="menuToggle" style="margin-top:8px;padding:10px;border-radius:8px;background:#0b67ff;color:#ececec;text-align:center;cursor:pointer">Close</label>
+      </div>
+    </div>
+    </header>
+    <!-- hero -->
+    <main>
+      <section class="hero" id="top">
+        <div class="left hero-card">
+          <h1>Design. Build. Launch.</h1>
+          <p class="lead">We craft beautiful, high-performance websites and products. Scalable, accessible and conversion-focused — ready for your next launch.</p>
+          <div class="cta-row">
+            <a href="#contact" class="btn primary">Request Proposal</a>
+            <a href="#pricing" class="btn alt">See Plans</a>
+          </div>
+          <div style="margin-top:18px; display:flex; gap:10px; flex-wrap:wrap; color:#64748b; font-size:13px">
+            <div style="background:#f1f6ff;padding:8px 12px;border-radius:8px">Free consult</div>
+            <div style="background:#f1f6ff;padding:8px 12px;border-radius:8px">30-day returns</div>
+            <div style="background:#f1f6ff;padding:8px 12px;border-radius:8px">24/7 support</div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="hero-card hero-image">
+            <!-- Top banner image (works) -->
+            <img src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1200&h=360&q=80" alt="Protect Make Up">
+          </div>
+        </div>
+      </section>
+
+      <!-- features -->
+      <section id="features" class="features" aria-label="Key features">
+        <div class="feature">
+          <h3>Performance</h3>
+          <p>Optimized markup and lightweight styles for fast page loads and great SEO.</p>
+        </div>
+        <div class="feature">
+          <h3>Accessibility</h3>
+          <p>Semantic structure and keyboard-friendly components to reach more users.</p>
+        </div>
+        <div class="feature">
+          <h3>Design System</h3>
+          <p>Consistent components, spacing and visual language for growth.</p>
+        </div>
+        <div class="feature">
+          <h3>Analytics</h3>
+          <p>Data-driven improvements with event-driven measurement and A/B testing ready.</p>
+        </div>
+      </section>
+
+      <!-- gallery -->
+      <section id="gallery" class="gallery" aria-label="Visual gallery">
+        <div class="row">
+          <div class="card" style="width:520px">
+            <div class="thumb">
+              <img src="https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?auto=format&fit=crop&w=1040&h=520&q=80" alt="Showcase 1">
+            </div>
+            <div class="meta"><strong>Showcase Project One</strong><div style="color:#64748b">Full product design & front-end implementation.</div></div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:18px; flex:1; min-width:260px">
+            <div class="card" style="height:240px; display:flex; flex-direction:column; justify-content:space-between">
+              <div class="thumb" style="height:150px">
+                <img src="https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=600&h=300&q=80"  width="300px"  alt="Showcase 2">
+              </div>
+              <div class="meta" style="padding:12px"><strong>Campaign Creative</strong><div style="color:#64748b;font-size:13px">Landing page and email design.</div></div>
+            </div>
+            <div class="card" style="height:240px; display:flex; flex-direction:column; justify-content:space-between">
+              <div class="thumb" style="height:150px">
+                <img src="inside-a-ga-dashboard.webp"  height="150px" width="800px" alt="Showcase 3">
+              </div>
+              <div class="meta" style="padding:12px"><strong>Analytics Dashboard</strong><div style="color:#64748b;font-size:13px">Clean data visualizations & performance.</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- products -->
+      <section id="products" class="products" aria-label="Products">
+        <div class="product">
+          <div class="thumb">
+            <img src="professional-microphone-and-headphones-on-stage-in-recording-studio-music-concept-recording-studio-in-the-background-with-a-microphone-ai-generated-free-photo.jpg" alt="Headphone">
+          </div>
+          <div class="info">
+            <strong>Studio Headphones</strong>
+            <div style="color:#64748b;font-size:13px">Comfort fit • ANC</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px">
+              <div style="font-weight:800;color:#0b67ff">Rs 12,900</div>
+              <a class="btn primary" href="#buy">Buy</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="thumb">
+            <img src="m04-tws-wireless-bluetooth-earbuds-mic-in-ear-headphones-with-led-display-immersive-sound-type-c-fast-charging-bluetooth-5-3-for-android-iphone-random-color-7.webp" alt="Wireless Earbuds">
+          </div>
+          <div class="info">
+            <strong>Wireless Earbuds</strong>
+            <div style="color:#64748b;font-size:13px">Compact • Long battery</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px">
+              <div style="font-weight:800;color:#0b67ff">Rs 5,900</div>
+              <a class="btn primary" href="#buy">Buy</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="thumb">
+            <img src="images.jpg" alt="Portable Speaker">
+          </div>
+          <div class="info">
+            <strong>Portable Speaker</strong>
+            <div style="color:#64748b;font-size:13px">Water resistant • Bass</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px">
+              <div style="font-weight:800;color:#0b67ff">Rs 8,900</div>
+              <a class="btn primary" href="#buy">Buy</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- pricing (PKR) -->
+      <section id="pricing" class="pricing" aria-label="Pricing">
+        <div class="plan">
+          <div style="font-size:18px;font-weight:800">Starter</div>
+          <div class="price">Rs 4,999 / mo</div>
+          <div style="color:#64748b">Essential features for small teams</div>
+          <ul style="margin-top:10px;padding-left:18px;color:#475569">
+            <li>Basic support</li>
+            <li>5 projects</li>
+            <li>10GB storage</li>
+          </ul>
+          <a class="btn primary" href="#contact">Choose</a>
+        </div>
+
+        <div class="plan">
+          <div style="font-size:18px;font-weight:800">Business</div>
+          <div class="price">Rs 12,999 / mo</div>
+          <div style="color:#64748b">Growth-focused features</div>
+          <ul style="margin-top:10px;padding-left:18px;color:#475569">
+            <li>Priority support</li>
+            <li>50 projects</li>
+            <li>100GB storage</li>
+          </ul>
+          <a class="btn primary" href="#contact">Choose</a>
+        </div>
+
+        <div class="plan">
+          <div style="font-size:18px;font-weight:800">Enterprise</div>
+          <div class="price">Rs 39,999 / mo</div>
+          <div style="color:#64748b">Advanced security and SLAs</div>
+          <ul style="margin-top:10px;padding-left:18px;color:#475569">
+            <li>Dedicated support</li>
+            <li>Unlimited projects</li>
+            <li>Custom storage</li>
+          </ul>
+          <a class="btn primary" href="#contact">Choose</a>
+        </div>
+      </section>
+
+
+      <!-- testimonials -->
+      <section class="testimonials" aria-label="Testimonials">
+        <h2 style="font-size:22px;margin-bottom:12px">What customers say</h2>
+        <div class="list">
+          <div class="testimonial">
+            <strong>Ali R.</strong>
+            <p>"ProSite redesigned our app and conversion rates jumped 32% within a month."</p>
+          </div>
+          <div class="testimonial">
+            <strong>farhan.</strong>
+            <p>"Fast delivery and excellent communication — highly recommend."</p>
+          </div>
+          <div class="testimonial">
+            <strong>Omar T.</strong>
+            <p>"Great design system and easy handoff to our engineers."</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- team -->
+      <section id="team" class="team" aria-label="Team">
+        <div class="member">
+          <div class="avatar">sw</div>
+          <div>
+            <div style="font-weight:800">sheheryar</div>
+            <div style="color:#64748b;font-size:13px">Head of Design</div>
+          </div>
+        </div>
+
+        <div class="member">
+          <div class="avatar">KM</div>
+          <div>
+            <div style="font-weight:800">Kamal M.</div>
+            <div style="color:#64748b;font-size:13px">Lead Engineer</div>
+          </div>
+        </div>
+
+        <div class="member">
+          <div class="avatar">RS</div>
+          <div>
+            <div style="font-weight:800">Raza S.</div>
+            <div style="color:#64748b;font-size:13px">Product Manager</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- blog previews -->
+      <section id="blog" class="blog" aria-label="Blog">
+        <h2 style="font-size:22px;margin-bottom:12px">Latest posts</h2>
+        <div class="list">
+          <div class="post">
+            <div class="img">
+              <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=600&h=360&q=80" alt="Post 1">
+            </div>
+            <div style="padding:12px">
+              <strong>Design trends 2025</strong>
+              <div style="color:#64748b;font-size:13px;margin-top:8px">How product design is evolving this year.</div>
+            </div>
+          </div>
+
+          <div class="post">
+            <div class="img">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&h=360&q=80" alt="Post 2">
+            </div>
+            <div style="padding:12px">
+              <strong>Building fast sites</strong>
+              <div style="color:#64748b;font-size:13px;margin-top:8px">Performance checklists that matter.</div>
+            </div>
+          </div>
+
+          <div class="post">
+            <div class="img">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&h=360&q=80" alt="Post 3">
+            </div>
+            <div style="padding:12px">
+              <strong>Team workflows</strong>
+              <div style="color:#64748b;font-size:13px;margin-top:8px">Design-to-dev handoff that scales.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+            <footer>
+  <div class="footer-section">
+    <h4>About Us</h4>
+    <p>We provide professional web solutions built with modern design and responsive layout.</p>
+  </div>
+
+  <div class="footer-section">
+    <h4>Quick Links</h4>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-section">
+    <h4>Contact</h4>
+    <ul>
+      <li>Email: fb8465841@example.com</li>
+      <li>Phone: +123 456 7890</li>
+      <li>Address: Main Street, City</li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
